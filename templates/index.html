@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <!DOCTYPE html>
 <html lang="en">
 
@@ -58,4 +59,66 @@
     <script src="{{ url_for('static', filename='script.js') }}"></script>
 </body>
 
+=======
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GrowWell Email Automation</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;700;900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1 class="bold-title">GrowWell</h1>
+            <p class="premium-badge">EMAIL AUTOMATION</p>
+        </header>
+
+        <main class="card premium-card">
+            <section class="textarea-section">
+                <label for="manualEmails" class="section-label">01. MANUAL ENTRY</label>
+                <textarea id="manualEmails" placeholder="Enter emails separated by commas or new lines..."></textarea>
+            </section>
+
+            <div class="upload-grid" style="grid-template-columns: 1fr;">
+                <section class="upload-item">
+                    <label for="csvFile" class="section-label">02. CSV UPLOAD</label>
+                    <div class="custom-file-input">
+                        <input type="file" id="csvFile" accept=".csv">
+                        <span class="file-dummy">Select CSV file</span>
+                    </div>
+                </section>
+            </div>
+
+            <div class="action-bar">
+                <button id="parseBtn" class="premium-btn primary">SCAN EMAILS</button>
+            </div>
+
+            <div id="previewSection" class="hidden">
+                <div class="preview-header">
+                    <h3>PARSED AUDIENCE (<span id="emailCount">0</span>)</h3>
+                    <div class="divider"></div>
+                </div>
+                <div class="email-list-wrapper">
+                    <ul id="emailList"></ul>
+                </div>
+                <button id="sendBtn" class="premium-btn dark">DEPOLY CAMPAIGN</button>
+            </div>
+
+            <div id="loader" class="hidden">
+                <div class="minimal-loader"></div>
+                <p class="loader-text">ESTABLISHING CONNECTION...</p>
+            </div>
+
+            <div id="messageBox" class="hidden"></div>
+        </main>
+    </div>
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+
+>>>>>>> 320d8823ff9b45d8c1cfa82b617d8d420f60e0e8
 </html>
